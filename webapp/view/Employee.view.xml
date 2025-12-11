@@ -1,0 +1,37 @@
+<mvc:View controllerName="jsonmexample.controller.Employee"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m" xmlns:core="sap.ui.core">
+    <Page id="page" title="{i18n>title}">
+     <content>
+        <Label id="lblEmpName" text="{i18n>empName}" class="sapUiTinyMargin"/>
+        <Input id="iptEmpName" width="35%"/>
+        <Label id="lblEmpSal" text="{i18n>empSalary}" class="sapUiTinyMargin"/>
+        <Input id="iptEmpSal" width="35%"/>
+        <Label id="lblEmpDsg" text="{i18n>empDesignation}" class="sapUiTinyMargin" />
+        <Select id="sltDsg" forceSelection="false">
+            <items>
+                <core:Item id="empDsgSE" key="SE" text="Software Engineer"/>
+                <core:Item id="empDsgTA" key="TA" text="Technical Analyst"/>
+                <core:Item id="empDsgFC" key="FC" text="Fiori Consultant"/>
+            </items>
+        </Select>
+        <Label id="lblEmpState" text="{i18n>empState}" class="sapUiTinyMargin"/>
+        <ComboBox id="cboxState" >
+          <items>
+                <core:Item id="empCityTS" key="TS" text="Telangana"/>
+                <core:Item id="empCityAP" key="AP" text="Andhra Pradesh"/>
+                <core:Item id="empCityTN" key="TN" text="Tamilnadu"/>
+            </items>
+        </ComboBox>
+        <Label id="lblEmpCity" text="{i18n>empCity}" class="sapUiTinyMargin"/>
+        <ComboBox id="cboxCity" >
+          <items>
+                <core:Item id="empCityGnt" key="GNT" text="Guntur"/>
+                <core:Item id="empCityHyd" key="HYD" text="Hyderabad"/>
+                <core:Item id="empCityPnr" key="PNR" text="Ponnur"/>
+            </items>
+        </ComboBox>
+        <DateTimePicker id="dTPicker"/>
+    </content>
+    </Page>
+</mvc:View>
