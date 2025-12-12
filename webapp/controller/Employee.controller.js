@@ -11,20 +11,23 @@ sap.ui.define([
                 EmployeeData:[
                     {
                         empName: "A Srikanth",
-                        empHomeTown: "Ponnur",
                         empDesignation: "Technical Analyst",
+                        empState: "Tamilnadu",
+                        empCity: "Madurai",
                         empSalary: "30,000"
                     },
                     {
                         empName: "S Masthan",
-                        empHomeTown: "Hyderabad",
                         empDesignation: "Fiori Consultant",
+                        empState: "Telangana",
+                        empCity: "Hyderabad",
                         empSalary: "80,000"
                     },
                     {
                         empName: "S Babllu",
-                        empHomeTown: "Guntur",
                         empDesignation: "Software Engineer",
+                        empState: "Andhra Pradesh",
+                        empCity: "Ponnur",
                         empSalary: "50,000"
                     }
                 ]
